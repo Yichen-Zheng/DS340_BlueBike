@@ -86,6 +86,4 @@ The [model and evaluation artifacts](forecasting/artifacts/) also include fitted
 
 ## AI Disclosure
 
-Eason Zheng was responsible for the forecasting work in this repository, including GBFS snapshot collection, CityBikes data preparation and label matching, 15-minute modeling, and evaluation against persistence. Eason used ChatGPT to assist with coding and debugging during development of the forecasting pipeline and to generate plotting scripts for the saved experiment results. The forecasting code uses scikit-learn for model fitting. Reported results were checked against the saved evaluation JSON files.
-
-The available development record does not establish which individual lines were AI-generated. This disclosure covers Eason's forecasting work.
+This project was developed with assistance from OpenAI Codex. Codex helped implement and test the data collection, forecasting, and evaluation code, analyze model results, and draft documentation and presentation materials. Eason Zheng directed the research questions and experimental choices. Reported metrics come from code run on the datasets identified in this README. Experiments using simulated data are labeled separately.
