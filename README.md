@@ -83,3 +83,7 @@ The [model and evaluation artifacts](forecasting/artifacts/) also include fitted
 - [Bluebikes System Data](https://bluebikes.com/system-data) publishes customer trip histories and station information. The [official GBFS discovery feed](https://gbfs.bluebikes.com/gbfs/gbfs.json) supplies live station-status and station-information endpoints.
 - Bike-share data by CityBikes contributors and available from [CityBikes Historical Data](https://data.citybik.es/). The archive stores station-status changes by network and month.
 - Large trip CSVs and real-data SQLite stores are local inputs. For the optional trip-flow scripts, put the extracted July and August files at the repo root as `2607.csv` and `2608.csv`. See the [official trip archive](https://s3.amazonaws.com/hubway-data/index.html).
+
+## AI Disclosure
+
+This project was developed with assistance from OpenAI Codex. Codex helped implement and test the data collection, forecasting, and evaluation code, analyze model results, and draft documentation and presentation materials. Eason Zheng directed the research questions and experimental choices. Reported metrics come from code run on the datasets identified in this README. Experiments using simulated data are labeled separately.
